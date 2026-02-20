@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ddi-ml"
+version = "0.1.0"
+description = "Drug-drug interaction prediction using machine learning"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+ddi-train = "ddi_ml.train:main"
+ddi-predict = "ddi_ml.predict:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
